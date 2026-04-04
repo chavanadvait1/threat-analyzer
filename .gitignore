@@ -1,0 +1,11 @@
+# Backend
+backend/venv/
+backend/__pycache__/
+backend/.env
+backend/threats.db
+backend/severity_model.pkl
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+.DS_Store

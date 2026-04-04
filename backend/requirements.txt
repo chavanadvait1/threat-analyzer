@@ -1,0 +1,7 @@
+Flask
+Flask-CORS
+groq
+scikit-learn
+python-dotenv
+numpy
+requests
